@@ -1,0 +1,6 @@
+{
+  "name": "TalentScout Multi-Agent HR Pipeline",
+  "description": "Aplikasi web interaktif bertenaga Gemini untuk menyaring kandidat pelamar kerja dan menyusun panduan wawancara secara otomatis melalui 4 agen AI spesialis berurutan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
